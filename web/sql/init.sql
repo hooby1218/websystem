@@ -64,18 +64,18 @@ CREATE TABLE announcements (
 INSERT INTO users
   (username, password, role, name, id_card, student_id, college, phone, balance)
 VALUES
-  ('admin', '123456', 'admin', '管理员', 'admin-id-card', NULL, NULL, '13800000000', 1000.00),
-  ('student1', '123456', 'student', '张三', '110101200001011234', '2021001', '计算机学院', '13800001111', 1000.00);
+  ('admin', '123456', 'admin', 'Admin', 'admin-id-card', NULL, NULL, '13800000000', 1000.00),
+  ('student1', '123456', 'student', 'Student One', '110101200001011234', '2021001', 'Computer College', '13800001111', 1000.00);
 
 INSERT INTO venues (name, type, price, capacity, is_open, time_start, time_end)
 VALUES
-  ('乒乓球1号桌', 'pingpong', 20.00, 1, 1, '08:00:00', '22:00:00'),
-  ('乒乓球2号桌', 'pingpong', 20.00, 1, 1, '08:00:00', '22:00:00'),
-  ('羽毛球1号场', 'badminton', 30.00, 1, 1, '08:00:00', '22:00:00'),
-  ('羽毛球2号场', 'badminton', 30.00, 1, 1, '08:00:00', '22:00:00'),
-  ('篮球场', 'basketball', 40.00, 1, 1, '08:00:00', '22:00:00'),
-  ('排球场', 'volleyball', 40.00, 1, 1, '08:00:00', '22:00:00'),
-  ('游泳馆', 'swimming', 50.00, 50, 1, '08:00:00', '22:00:00');
+  ('Pingpong Table 1', 'pingpong', 20.00, 1, 1, '08:00:00', '22:00:00'),
+  ('Pingpong Table 2', 'pingpong', 20.00, 1, 1, '08:00:00', '22:00:00'),
+  ('Badminton Court 1', 'badminton', 30.00, 1, 1, '08:00:00', '22:00:00'),
+  ('Badminton Court 2', 'badminton', 30.00, 1, 1, '08:00:00', '22:00:00'),
+  ('Basketball Court', 'basketball', 40.00, 1, 1, '08:00:00', '22:00:00'),
+  ('Volleyball Court', 'volleyball', 40.00, 1, 1, '08:00:00', '22:00:00'),
+  ('Swimming Pool', 'swimming', 50.00, 50, 1, '08:00:00', '22:00:00');
 
 INSERT INTO announcements (content)
-VALUES ('欢迎进入体育馆预约系统');
+VALUES ('Welcome to the sports venue booking system');
